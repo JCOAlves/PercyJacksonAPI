@@ -14,10 +14,13 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
+    "body-parser": "^2.4.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "express-rate-limit": "^8.7.0"
+    "express-rate-limit": "^8.7.0",
+    "ip-address": "^10.7.6",
+    "qs": "^6.17.1"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
