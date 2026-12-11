@@ -99,7 +99,7 @@
 		"name": "Ella",
 		"description": "Ella is a small, red-feathered, and skinny harpy. Her eidetic memory gives her the ability to memorize almost anything she reads. She read parts of the sacred Sibylline Books of Rome before they were destroyed and can recite the prophecies from the books, making her a very valuable person, especially to the Romans. The first full prophecy she recited in the series was about the third book, The Mark of Athena. She is currently in a relationship with Tyson, the Cyclops.",
 		"category": "Creature",
-		"photoLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2h1c6adTEcovntWJu6Lg63ts6fyNQnmBjPnlQJSuhyQ&s=10",
+		"photoLink": "https://static.wikia.nocookie.net/olympians/images/3/3a/Ella-Viria.jpg/revision/latest/scale-to-width-down/1000?cb=20260902193421",
 		"camp": "Camp Jupiter",
 		"pantheon": "Roman",
 		"artifacts": [
@@ -306,7 +306,7 @@
 		"description": "Tyson is a Cyclops, a son of Poseidon, and Percy Jackson’s half brother. He is the current general of the Cyclopes army.",
 		"category": "Creature",
 		"photoLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FvhtINLvcw4OXI7QPH-HJQzXRm3twYRdxV6EhU47kw&s=10",
-		"cabin": "3",
+		"cabin": 3,
 		"camp": "Camp Half-Blood",
 		"pantheon": "Greek",
 		"artifacts": [
@@ -318,6 +318,7 @@
 		"description": "Zoë Nightshade is a lieutenant in the Artemis Hunters. She was originally a member of the Hesperides, the nymphs of the sunset, and the daughter of the Titan Atlas and the Oceanid Pleione.",
 		"category": "Creature",
 		"photoLink": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR73Kz1fqIF3CbfQOkMFqlULIe2Q_QYS-818zZT13IjNQ&s=10",
-		"pantheon": "Greek"
+		"pantheon": "Greek",
+		"cabin": 8
 	}
 ]
