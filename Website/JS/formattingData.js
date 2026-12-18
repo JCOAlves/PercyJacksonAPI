@@ -2,9 +2,9 @@ export default function formattingData(listData, nameRoute) {
     switch (nameRoute) {
         case "characters":
             listData = listData.map(i => i = `
-                <div class="flex flex-col min-w-40">
+                <div class="flex flex-col min-w-60 max-w-120">
                     <img src="${i.photoLink}" alt="Picture of ${i.name}" onerror="this.onerror=null; this.src='../Imgs/notFounds/characterNotFound.png';" 
-                        class="object-top object-cover rounded-t-lg border-1 h-80 md:h-70">
+                        class="object-top object-cover rounded-t-lg border-1 w-full h-90">
                     <div class="flex flex-col gap-2 rounded-b-lg border-x-1 border-b-1 p-3 ">
                         <p class="font-semibold text-[20px] text-center title">${i.name}</p>
                         <p><strong>Character type:</strong> ${i.category}</p>
@@ -24,9 +24,9 @@ export default function formattingData(listData, nameRoute) {
 
         case "artifacts":
             listData = listData.map(i => i = `
-                <div class="flex flex-col min-w-40">
+                <div class="flex flex-col min-w-60 max-w-120">
                     <img src="${i.photoLink}" alt="Picture of ${i.name}" onerror="this.onerror=null; this.src='../Imgs/notFounds/artifactNotFound.png';"
-                        class="rounded-t-lg border-1 h-80 md:h-70 object-top object-cover">
+                        class="rounded-t-lg border-1 w-full h-90 object-top object-cover">
                     <div class="flex flex-col gap-2 rounded-b-lg  border-x-1 border-b-1 p-3">
                         <p class="font-semibold text-[20px] text-center title">${i.name}</p>
                         <p class="text-justify">${i.description}</p>
@@ -38,9 +38,9 @@ export default function formattingData(listData, nameRoute) {
 
         case "cabins":
             listData = listData.map(i => i = `
-                <div class="flex flex-col min-w-40">
+                <div class="flex flex-col min-w-60 max-w-120">
                     <img src="${i.photoLink}" alt="Picture of cabin ${i.cabinNumber}" onerror="this.onerror=null; this.src='../Imgs/notFounds/cabinNotFound.png';"
-                        class="rounded-t-lg border-1 h-80 md:h-70 object-top object-cover">
+                        class="rounded-t-lg border-1 w-full h-90 object-top object-cover">
                     <div class="flex flex-col gap-2 rounded-b-lg  border-x-1 border-b-1 p-3 ">
                         <p class="font-semibold text-[20px] text-center title">Cabin ${i.cabinNumber}</p>
                         <p><strong>Divinity:</strong> ${i.divinity}</p>
@@ -52,9 +52,9 @@ export default function formattingData(listData, nameRoute) {
 
         case "places":
             listData = listData.map(i => i = `
-                <div class="flex flex-col min-w-40">
+                <div class="flex flex-col min-w-60 max-w-120">
                     <img src="${i.photoLink}" onerror="this.onerror=null; this.src='../Imgs/notFounds/placeNotFound.png';"
-                        alt="Picture of ${i.name}" class="rounded-t-lg border-1 h-80 md:h-70 object-top object-cover ">
+                        alt="Picture of ${i.name}" class="rounded-t-lg border-1 w-full h-90 object-top object-cover ">
                     <div class="flex flex-col gap-2 rounded-b-lg  border-x-1 border-b-1 p-3 ">
                         <p class="font-semibold text-[20px] text-center title">${i.name}</p>
                         <p><strong>Location:</strong> ${i.location}</p>
@@ -65,9 +65,9 @@ export default function formattingData(listData, nameRoute) {
 
         case "sagas/books":
             listData = listData.map(i => i = `
-                <div class="flex flex-col min-w-40">
+                <div class="flex flex-col min-w-60 max-w-120">
                     <img src="${i.photoLink}" alt="Picture of ${i.title}" onerror="this.onerror=null; this.src='../Imgs/notFounds/bookNotFound.png';"
-                        class="object-top object-contain rounded-t-lg border-1 min-h-50 max-h-80 bg-gray-100">
+                        class="object-top object-contain rounded-t-lg border-1 w-full h-90 bg-gray-100">
                     <div class="flex flex-col gap-2 rounded-b-lg  border-x-1 border-b-1 p-3 ">
                         <p class="font-semibold text-[20px] text-center title">${i.title}</p>
                         <p><strong>Author:</strong> ${i.author}</p>

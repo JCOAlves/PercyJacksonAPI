@@ -37,7 +37,7 @@ export default async function RequestingData(event) {
             let listData = ResponseServer.data;
             listData = formattingData(listData, nameRoute);
             document.getElementById("resultAPI").innerHTML = `<div class="grid grid-cols-1 xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 
-                 gap-4 justify-center items-start w-full mx-auto">${listData.join("")}</div>`;
+                 gap-4 place-items-center justify-center items-start w-full mx-auto">${listData.join("")}</div>`;
 
         } else {
             document.getElementById("resultAPI").innerHTML = `<div class="my-8">
